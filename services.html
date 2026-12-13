@@ -4,34 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الخدمات والأسعار | أُلفة</title>
-<meta name="description" content="خدمات أُلفة في الرياض: صيانة مكيفات، تنظيف بالبخار، تركيب ونقل، وصيانة أجهزة منزلية، مع أسعار معلنة قبل الزيارة.">
+<meta name="description" content="أسعار صيانة المكيفات والتنظيف بالبخار والتركيب والنقل والأجهزة المنزلية في الرياض، معلنة قبل بدء الشغل.">
 <meta name="theme-color" content="#0f6b5c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b5c'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' fill='%23fff' text-anchor='middle'%3Eأ%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:site_name" content="أُلفة — نموذج عرض">
+<meta property="og:title" content="الخدمات والأسعار | أُلفة">
+<meta property="og:description" content="أسعار صيانة المكيفات والتنظيف بالبخار والتركيب والنقل والأجهزة المنزلية في الرياض، معلنة قبل بدء الشغل.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b5c'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' fill='%23fff' text-anchor='middle'%3Eأ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.html" aria-label="أُلفة — الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أُلفة</strong><small>خدمات التكييف والأجهزة المنزلية</small></span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">القائمة</button>
     <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
       <a href="index.html">الرئيسية</a>
-      <a href="services.html" aria-current="page">خدماتنا</a>
+      <a href="services.html" aria-current="page">الخدمات والأسعار</a>
       <a href="area-alolaya.html">المناطق</a>
       <a href="contact.html">تواصل معنا</a>
-      <a class="btn btn-primary btn-sm" href="contact.html">احجز زيارة</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="contact.html">احجز زيارة</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <section>
+  <section class="section section--tight">
     <div class="wrap">
       <p class="eyebrow">الأسعار معلنة قبل البدء</p>
       <h1>الخدمات والأسعار</h1>
@@ -39,35 +47,38 @@
     </div>
   </section>
 
-  <section id="ac" style="padding-top:0">
+  <section class="section section--tight" id="ac">
     <div class="wrap">
       <div class="section-head"><h2>صيانة المكيفات</h2><p>سبليت، شباك، ومركزي — للشقق والمكاتب.</p></div>
       <div class="grid grid-2">
         <div class="panel">
+          <table class="price-table">
+            <caption>أسعار الصيانة</caption>
+            <thead><tr><th scope="col">الخدمة</th><th scope="col">السعر</th></tr></thead>
+            <tbody>
+            <tr><td>فحص وتشخيص<small>يشمل الزيارة وشرح العطل</small></td><td>١٥٠ ريال</td></tr>
+            <tr><td>تعبئة فريون سبليت<small>حسب نوع الغاز وطول التمديد</small></td><td>من ٢٥٠ ريال</td></tr>
+            <tr><td>تغيير كابستور<small>شامل القطعة</small></td><td>من ٢٠٠ ريال</td></tr>
+            <tr><td>معالجة تسريب ماء<small>تنظيف التصريف وفحص الحوض</small></td><td>من ١٨٠ ريال</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
           <h3>إيش يشمل الفحص</h3>
-          <ul style="margin:0;padding-inline-start:1.1rem;color:var(--muted);font-size:.94rem">
+          <ul class="list-check">
             <li>قياس ضغط الفريون وحرارة الهواء الخارج</li>
             <li>فحص الكابستور والريلاي والكمبروسر</li>
             <li>فحص تصريف الماء ومنع التسريب</li>
             <li>تنظيف الفلاتر وفحص التوصيلات الكهربائية</li>
           </ul>
         </div>
-        <div class="panel">
-          <h3>الأسعار</h3>
-          <ul style="margin:0;padding-inline-start:1.1rem;color:var(--muted);font-size:.94rem">
-            <li>فحص وتشخيص: ١٥٠ ريال</li>
-            <li>تعبئة فريون سبليت: من ٢٥٠ ريال</li>
-            <li>تغيير كابستور: من ٢٠٠ ريال شامل القطعة</li>
-            <li>معالجة تسريب ماء: من ١٨٠ ريال</li>
-          </ul>
-        </div>
       </div>
     </div>
   </section>
 
-  <section id="clean">
+  <section class="section section--tight" id="clean">
     <div class="wrap">
-      <div class="section-head"><h2>تنظيف بالبخار</h2><p>غسيل عميق للوحدة الداخلية والخارجية.</p></div>
+      <div class="section-head"><h2>تنظيف بالبخار</h2><p>غسيل عميق للوحدة الداخلية والخارجية، وتعقيم الفلاتر.</p></div>
       <div class="grid grid-3">
         <div class="card"><h3>وحدة سبليت</h3><p>غسيل الوحدة الداخلية بالبخار، تعقيم الفلاتر، وتنظيف الحوض.</p><span class="price">من ١٩٠ ريال</span></div>
         <div class="card"><h3>وحدتان أو أكثر</h3><p>خصم على كل وحدة إضافية في نفس الزيارة.</p><span class="price">من ١٥٠ ريال للوحدة</span></div>
@@ -76,32 +87,35 @@
     </div>
   </section>
 
-  <section id="install">
+  <section class="section section--tight" id="install">
     <div class="wrap">
       <div class="section-head"><h2>تركيب ونقل</h2><p>تمديد نحاس جديد واختبار تشغيل قبل التسليم.</p></div>
       <div class="grid grid-2">
         <div class="panel">
+          <table class="price-table">
+            <caption>أسعار التركيب والنقل</caption>
+            <thead><tr><th scope="col">الخدمة</th><th scope="col">السعر</th></tr></thead>
+            <tbody>
+            <tr><td>تركيب سبليت<small>شامل تمديد حتى ٣ متر وحوامل التثبيت</small></td><td>من ٣٥٠ ريال</td></tr>
+            <tr><td>فك ونقل داخل الرياض<small>فك آمن وتغليف واختبار تشغيل في المكان الجديد</small></td><td>من ٢٥٠ ريال</td></tr>
+            <tr><td>كل متر نحاس إضافي<small>تمديد جديد بمواسير معزولة</small></td><td>٣٥ ريال</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
           <h3>التركيب يشمل</h3>
-          <ul style="margin:0;padding-inline-start:1.1rem;color:var(--muted);font-size:.94rem">
+          <ul class="list-check">
             <li>تمديد نحاس حتى ٣ متر</li>
             <li>حوامل تثبيت للوحدة الخارجية</li>
             <li>تفريغ الهواء واختبار التشغيل</li>
             <li>شرح طريقة الاستخدام والصيانة</li>
           </ul>
         </div>
-        <div class="panel">
-          <h3>الأسعار</h3>
-          <ul style="margin:0;padding-inline-start:1.1rem;color:var(--muted);font-size:.94rem">
-            <li>تركيب سبليت: من ٣٥٠ ريال</li>
-            <li>فك ونقل داخل الرياض: من ٢٥٠ ريال</li>
-            <li>كل متر نحاس إضافي: ٣٥ ريال</li>
-          </ul>
-        </div>
       </div>
     </div>
   </section>
 
-  <section id="appliances">
+  <section class="section section--tight" id="appliances">
     <div class="wrap">
       <div class="section-head"><h2>الأجهزة المنزلية</h2><p>غسالات، ثلاجات، غسالات صحون، ونشافات.</p></div>
       <div class="grid grid-3">
@@ -112,9 +126,9 @@
     </div>
   </section>
 
-  <section>
+  <section class="section" id="faq">
     <div class="wrap">
-      <div class="section-head"><h2>أسئلة متكررة</h2></div>
+      <div class="section-head"><h2>أسئلة متكررة</h2><p>لو سؤالك مش هنا، اكتبه في نموذج الحجز ونجاوبك عليه.</p></div>
       <details open>
         <summary>هل السعر يشمل قطع الغيار؟</summary>
         <p>سعر الفحص يشمل الزيارة والتشخيص فقط. أي قطعة غيار تُبلَّغ بسعرها قبل التركيب، وأنت تقرر إذا تكمّل أو لا.</p>
@@ -131,14 +145,20 @@
         <summary>هل تصدرون فاتورة ضريبية؟</summary>
         <p>نعم، فاتورة ضريبية إلكترونية لكل زيارة.</p>
       </details>
+      <details>
+        <summary>هل تغطون المكاتب والشركات؟</summary>
+        <p>نعم، ونقدر نرتب زيارة دورية للمكاتب بعقد صيانة شهري أو ربع سنوي.</p>
+      </details>
     </div>
   </section>
 
-  <section>
-    <div class="wrap"><div class="band">
-      <div><h2>جاهز تحجز؟</h2><p>اختر الخدمة والحي والوقت، ونتواصل معك للتأكيد.</p></div>
-      <a class="btn btn-ghost" href="contact.html">احجز زيارة</a>
-    </div></div>
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="band reveal">
+        <div><h2>جاهز تحجز؟</h2><p>اختر الخدمة والحي والوقت، ونتواصل معك للتأكيد.</p></div>
+        <a class="btn" href="contact.html">احجز زيارة</a>
+      </div>
+    </div>
   </section>
 </main>
 
@@ -149,7 +169,7 @@
         <span class="brand-mark" aria-hidden="true">أ</span>
         <span class="brand-text"><strong>أُلفة</strong><small>خدمات التكييف والأجهزة المنزلية</small></span>
       </a>
-      <p style="font-size:.88rem;margin-top:.8rem">صيانة وتنظيف وتركيب مكيفات، وصيانة أجهزة منزلية داخل الرياض.</p>
+      <p style="font-size:.88rem;margin-top:.9rem;color:#b9cbc7">صيانة وتنظيف وتركيب مكيفات، وصيانة أجهزة منزلية داخل الرياض.</p>
     </div>
     <div>
       <h4>روابط</h4>
@@ -173,6 +193,12 @@
   </div>
   <p class="demo-note">هذا موقع تجريبي صُمّم كعيّنة أعمال. الاسم التجاري والخدمات والأسعار وأرقام التواصل كلها افتراضية، ولا يمثّل الموقع أي عميل حقيقي. © <span id="year">2026</span> أُلفة — نموذج عرض.</p>
 </footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="contact.html">احجز زيارة</a>
+  <a class="btn btn-ghost" href="services.html">الأسعار</a>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
 </body>
