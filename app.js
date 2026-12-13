@@ -2,6 +2,25 @@
 (function () {
   'use strict';
 
+
+  /* شريط تقدم التمرير */
+  var bar = document.getElementById('scroll-progress');
+  if (bar) {
+    var upd = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    upd(); window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
+  }
+
+  /* حالة تحميل الصور */
+  document.querySelectorAll('.media img').forEach(function (im) {
+    var wrap = im.closest('.media');
+    var done = function () { im.classList.add('loaded'); if (wrap) wrap.classList.add('loaded'); };
+    if (im.complete && im.naturalWidth) { done(); } else { im.addEventListener('load', done); im.addEventListener('error', done); }
+  });
+
   /* قائمة الموبايل */
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
