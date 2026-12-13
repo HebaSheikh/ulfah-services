@@ -6,9 +6,16 @@
 <title>أُلفة | صيانة مكيفات وأجهزة منزلية في الرياض</title>
 <meta name="description" content="أُلفة لخدمات التكييف والأجهزة المنزلية في الرياض: صيانة وتنظيف وتركيب مكيفات، وصيانة غسالات وثلاجات. سعر معلن قبل البدء وضمان ٣٠ يوم على الإصلاح.">
 <meta name="theme-color" content="#0f6b5c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b5c'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' fill='%23fff' text-anchor='middle'%3Eأ%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:site_name" content="أُلفة — نموذج عرض">
+<meta property="og:title" content="أُلفة | صيانة مكيفات وأجهزة منزلية في الرياض">
+<meta property="og:description" content="أُلفة لخدمات التكييف والأجهزة المنزلية في الرياض: صيانة وتنظيف وتركيب مكيفات، وصيانة غسالات وثلاجات. سعر معلن قبل البدء وضمان ٣٠ يوم على الإصلاح.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b5c'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' fill='%23fff' text-anchor='middle'%3Eأ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,17 +23,17 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.html" aria-label="أُلفة — الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أُلفة</strong><small>خدمات التكييف والأجهزة المنزلية</small></span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">القائمة</button>
     <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
       <a href="index.html" aria-current="page">الرئيسية</a>
-      <a href="services.html">خدماتنا</a>
+      <a href="services.html">الخدمات والأسعار</a>
       <a href="area-alolaya.html">المناطق</a>
       <a href="contact.html">تواصل معنا</a>
-      <a class="btn btn-primary btn-sm" href="contact.html">احجز زيارة</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="contact.html">احجز زيارة</a>
     </nav>
   </div>
 </header>
@@ -37,7 +44,7 @@
       <div class="hero-copy">
         <p class="eyebrow">الرياض · زيارة خلال ٢٤ ساعة</p>
         <h1>صيانة مكيفات وأجهزة منزلية تنتهي من أول زيارة</h1>
-        <p class="lead">فنيون مقيمون داخل الرياض، سعر معلن قبل ما نبدأ الشغل، وضمان ٣٠ يوم على الإصلاح. احجز في دقيقة وحدد الوقت اللي يناسبك.</p>
+        <p class="lead">فنيون مقيمون داخل الرياض، سعر معلن قبل ما يبدأ الشغل، وضمان ٣٠ يوم على الإصلاح. احجز في دقيقة وحدد الوقت اللي يناسبك.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="contact.html">احجز زيارة</a>
           <a class="btn btn-ghost" href="services.html">شوف الخدمات والأسعار</a>
@@ -74,7 +81,7 @@
     </div>
   </section>
 
-  <section id="services">
+  <section class="section" id="services">
     <div class="wrap">
       <div class="section-head reveal">
         <h2>خدماتنا</h2>
@@ -113,7 +120,7 @@
     </div>
   </section>
 
-  <section id="how">
+  <section class="section section--tight" id="how">
     <div class="wrap">
       <div class="section-head reveal">
         <h2>كيف تشتغل الزيارة</h2>
@@ -127,44 +134,44 @@
     </div>
   </section>
 
-  <section id="areas">
+  <section class="section" id="areas">
     <div class="wrap">
       <div class="section-head reveal">
         <h2>نغطي أحياء الرياض</h2>
         <p>فنيون مقيمون داخل المدينة، عشان الوصول يكون أسرع. اختر حيّك:</p>
       </div>
       <div class="grid grid-3">
-        <article class="card area-card reveal">
+        <a class="card area-card reveal" href="area-alolaya.html">
           <span class="area-meta">شمال الرياض</span>
           <h3>العليا</h3>
           <p>صيانة مكيفات وأجهزة منزلية في العليا والمكاتب والشقق حول طريق الملك فهد.</p>
-          <a class="card-link" href="area-alolaya.html">خدمات العليا</a>
-        </article>
-        <article class="card area-card reveal">
+          <span class="card-link">خدمات العليا</span>
+        </a>
+        <a class="card area-card reveal" href="area-alnarjis.html">
           <span class="area-meta">شمال الرياض</span>
           <h3>النرجس</h3>
           <p>تغطية يومية للنرجس والحي القريب، بزيارات صباحية ومسائية.</p>
-          <a class="card-link" href="area-alnarjis.html">خدمات النرجس</a>
-        </article>
-        <article class="card area-card reveal">
+          <span class="card-link">خدمات النرجس</span>
+        </a>
+        <a class="card area-card reveal" href="area-almalqa.html">
           <span class="area-meta">غرب الرياض</span>
           <h3>الملقا</h3>
           <p>تركيب وصيانة للمكيفات والغسالات في الملقا وحطين.</p>
-          <a class="card-link" href="area-almalqa.html">خدمات الملقا</a>
-        </article>
+          <span class="card-link">خدمات الملقا</span>
+        </a>
       </div>
-      <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">حي ثاني؟ <a href="contact.html" style="color:var(--brand);font-weight:600">كلّمنا ونتأكد من التغطية</a>.</p>
+      <p class="muted-note" style="margin-top:1rem">حي ثاني؟ <a href="contact.html" style="color:var(--brand);font-weight:600">كلّمنا ونتأكد من التغطية</a>.</p>
     </div>
   </section>
 
-  <section>
+  <section class="section section--tight">
     <div class="wrap">
       <div class="band reveal">
         <div>
           <h2>المكيف ما يبرد؟ لا تنتظر حتى يشتد الحر</h2>
           <p>احجز زيارة اليوم أو بكرة، والسعر معلن قبل ما يبدأ الشغل.</p>
         </div>
-        <a class="btn btn-ghost" href="contact.html">احجز زيارة</a>
+        <a class="btn" href="contact.html">احجز زيارة</a>
       </div>
     </div>
   </section>
@@ -177,7 +184,7 @@
         <span class="brand-mark" aria-hidden="true">أ</span>
         <span class="brand-text"><strong>أُلفة</strong><small>خدمات التكييف والأجهزة المنزلية</small></span>
       </a>
-      <p style="font-size:.88rem;margin-top:.8rem">صيانة وتنظيف وتركيب مكيفات، وصيانة أجهزة منزلية داخل الرياض.</p>
+      <p style="font-size:.88rem;margin-top:.9rem;color:#b9cbc7">صيانة وتنظيف وتركيب مكيفات، وصيانة أجهزة منزلية داخل الرياض.</p>
     </div>
     <div>
       <h4>روابط</h4>
@@ -201,6 +208,11 @@
   </div>
   <p class="demo-note">هذا موقع تجريبي صُمّم كعيّنة أعمال. الاسم التجاري والخدمات والأسعار وأرقام التواصل كلها افتراضية، ولا يمثّل الموقع أي عميل حقيقي. © <span id="year">2026</span> أُلفة — نموذج عرض.</p>
 </footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="contact.html">احجز زيارة</a>
+  <a class="btn btn-ghost" href="services.html">الأسعار</a>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
