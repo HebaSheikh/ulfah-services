@@ -39,3 +39,20 @@ python3 -m http.server 8000
 ```
 
 ثم افتح `http://localhost:8000`.
+
+## صور الموقع والترخيص
+
+الصور من Pexels، ورخصة Pexels تسمح بالاستخدام التجاري مجانًا بدون إلزام بنسبة. الصور مستخدمة هنا في نموذج عرض فقط، والصور نفسها ليست ملكًا للنشاط الوهمي.
+
+| مكان الصورة | رابط الصورة | الترخيص |
+| --- | --- | --- |
+| صورة الهيرو (غرفة معيشة) | https://www.pexels.com/photo/30386991/ | Pexels License |
+| بطاقة صيانة المكيفات | https://www.pexels.com/photo/41253532/ | Pexels License |
+| بطاقة التنظيف/الصيانة | https://www.pexels.com/photo/4792525/ | Pexels License |
+| بطاقة التركيب والنقل | https://www.pexels.com/photo/7347538/ | Pexels License |
+| بطاقة الأجهزة المنزلية | https://www.pexels.com/photo/29713266/ | Pexels License |
+| شريط الأحياء | https://www.pexels.com/photo/40908585/ | Pexels License |
+
+نص الترخيص: https://www.pexels.com/license/
+
+الصور تُحمَّل من شبكة Pexels بمقاسين (480 و960 بكسل) عبر `srcset`، مع `loading="lazy"` لكل صورة أسفل الشاشة الأولى و`fetchpriority="high"` لصورة الهيرو.
